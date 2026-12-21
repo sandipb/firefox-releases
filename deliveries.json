@@ -224,7 +224,8 @@
       },
       "162.0.2": {
         "attempts": 1,
-        "status": "pending"
+        "post_id": "1584588534000517182",
+        "status": "delivered"
       }
     },
     "discord-test": {
