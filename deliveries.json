@@ -459,7 +459,8 @@
       },
       "162.0.2": {
         "attempts": 1,
-        "status": "pending"
+        "post_id": "117824929759193158",
+        "status": "delivered"
       }
     }
   },
